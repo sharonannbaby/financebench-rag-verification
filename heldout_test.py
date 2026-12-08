@@ -15,7 +15,6 @@ SPLIT = "test"
 SAMPLE_SIZE = 300
 SEED = 0
 
-
 def table_text(tbl):
     """The table field as plain text (it may be a string or a list of rows)."""
     if not tbl:
@@ -144,16 +143,23 @@ def run(rows, retrieve, llm, judge, outdir, tag):
         retry["correctness"] = []
 
     n, n_ref = len(df_a), len(retry)
-    rc = int((retry["correctness"] >= 1).sum()) if n_ref else 0
-    rp = int(((retry["correctness"] > 0) & (retry["correctness"] < 1)).sum()) if n_ref else 0
-    sr = int(retry["refused"].sum()) if n_ref else 0
-    wr = n_ref - rc - rp - sr
+    if n_ref:
+        answered = ~retry["refused"].astype(bool)      
+        corr = retry["correctness"]
+        rc = int(((corr >= 1) & answered).sum())
+        rp = int(((corr > 0) & (corr < 1) & answered).sum())
+        sr = int((~answered).sum())
+        wr = int(((corr <= 0) & answered).sum())
+        judge_credit_to_refusals = int(((corr > 0) & ~answered).sum())
+    else:
+        rc = rp = sr = wr = judge_credit_to_refusals = 0
     lo, hi = wilson(rc, n_ref)
     a_corr = df_a["correctness"].mean()
     after = df_a.set_index("question")["correctness"].copy()
     if n_ref:
-        for q, c in zip(retry["question"], retry["correctness"]):
-            after[q] = c
+        for q, c, ok in zip(retry["question"], retry["correctness"], answered):
+            if ok:                                       
+                after[q] = c
     summary = {
         "n_questions": n, "A_correctness": round(a_corr, 3),
         "A_refusals": n_ref, "A_refusal_rate": round(n_ref / n, 3),
@@ -162,6 +168,7 @@ def run(rows, retrieve, llm, judge, outdir, tag):
         "wilson95_low": round(lo, 3), "wilson95_high": round(hi, 3),
         "retry_partial": rp, "retry_still_refused": sr, "retry_wrong_answer": wr,
         "retry_wrong_share": round(wr / n_ref, 3) if n_ref else float("nan"),
+        "judge_credit_to_still_refused": judge_credit_to_refusals,
         "retry_untraceable_numbers": int(retry["untraceable_number"].sum()) if n_ref else 0,
         "A_plus_retry_correctness": round(after.mean(), 3),
         "avg_extra_tokens_per_retry": round(retry["extra_tokens"].mean(), 1) if n_ref else 0,
@@ -170,7 +177,6 @@ def run(rows, retrieve, llm, judge, outdir, tag):
     df_a.drop(columns=["retrieved_contexts"]).to_csv(
         os.path.join(outdir, "heldout_A_per_question.csv"), index=False)
     retry.to_csv(os.path.join(outdir, "heldout_retry_details.csv"), index=False)
-
 
     cand = retry[~retry["refused"]] if n_ref else retry
     pick = cand.sample(n=min(20, len(cand)), random_state=SEED) if len(cand) else cand
@@ -218,3 +224,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
