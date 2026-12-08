@@ -1,22 +1,3 @@
-"""
-Held-out test of the refusal-recovery fix (see FROZEN_SPEC.md).
-
-Dataset: T2-RAGBench, FinQA subset (G4KMU/t2-ragbench). Every question comes with its own short
-document (text plus table), so retrieval is scoped to that document, as in the main run.
-
-Pipeline = the frozen one, imported (not copied) from the main scripts:
-  condition A      rag_verification_experiment.py  (1200/150 chunks, bge-small, FAISS, top 6,
-                   gpt-4o-mini, temperature 0, ANSWER_PROMPT)
-  retry of refusals  recovery_test.py  RECOVERY_PROMPT, variant R1 (same chunks, new prompt)
-  judge            rag_verification_experiment.py  CORRECT_PROMPT
-RAGAS is skipped (slow, not needed for this question).
-
-Usage (Colab):
-    python heldout_test.py --n 10  --outdir results/heldout_trial     # trial
-    python heldout_test.py --n 300 --outdir results/heldout           # full run
-
-The first --n questions of the same seeded sample are used, so the trial is a prefix of the full run.
-"""
 import argparse
 import math
 import os
@@ -35,9 +16,6 @@ SAMPLE_SIZE = 300
 SEED = 0
 
 
-# --------------------------------------------------------------------------- #
-# Data
-# --------------------------------------------------------------------------- #
 def table_text(tbl):
     """The table field as plain text (it may be a string or a list of rows)."""
     if not tbl:
@@ -80,6 +58,12 @@ def load_sample(n):
     return [ds[i] for i in idx]
 
 
+def reference_text(r):
+    """Reference shown to the judge: the program answer (a bare number, often an unrounded
+    fraction) together with the original FinQA answer, which carries the unit or percent sign."""
+    return f"{r['program_answer']} (original FinQA answer: {r['original_answer']})"
+
+
 def adapt(raw_rows):
     """Convert dataset rows to the row format the main script expects, plus Documents."""
     from langchain_core.documents import Document
@@ -92,7 +76,7 @@ def adapt(raw_rows):
             docs.append(Document(page_content=text,
                                  metadata={"doc": r["context_id"], "page": 0}))
         rows.append({"id": r["id"], "question": r["question"], "doc_name": r["context_id"],
-                     "answer": str(r["program_answer"]),
+                     "answer": reference_text(r),
                      "evidence": [{"evidence_page_num": 0}]})
     print(f"{len(rows)} questions, {len(docs)} distinct documents; "
           f"table appended to the context in {appended} of them")
@@ -106,9 +90,6 @@ def build_chunks(docs):
     return splitter.split_documents(docs)
 
 
-# --------------------------------------------------------------------------- #
-# Retry of A's refusals (variant R1 of recovery_test.py)
-# --------------------------------------------------------------------------- #
 def retry_refusals(refused, llm):
     out = []
     for i, r in enumerate(refused.to_dict("records")):
@@ -138,9 +119,6 @@ def wilson(k, n, z=1.96):
     return (c - h, c + h)
 
 
-# --------------------------------------------------------------------------- #
-# Whole run (llm and judge are passed in so it can be tested without an API key)
-# --------------------------------------------------------------------------- #
 def run(rows, retrieve, llm, judge, outdir, tag):
     def cached(step, build):
         path = os.path.join(outdir, f"ckpt_heldout_{tag}_{step}.pkl")
@@ -193,8 +171,7 @@ def run(rows, retrieve, llm, judge, outdir, tag):
         os.path.join(outdir, "heldout_A_per_question.csv"), index=False)
     retry.to_csv(os.path.join(outdir, "heldout_retry_details.csv"), index=False)
 
-    # Reading sheet: up to 20 random retried answers that are not refusals, for the user's own
-    # strict reading (my_verdict: correct / partial / wrong).
+
     cand = retry[~retry["refused"]] if n_ref else retry
     pick = cand.sample(n=min(20, len(cand)), random_state=SEED) if len(cand) else cand
     sheet = pick[["question", "reference", "response", "correctness"]].rename(
