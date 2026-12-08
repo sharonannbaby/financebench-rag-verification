@@ -40,7 +40,7 @@ difference is caused by the layer alone.
 | `recovery_test.py` | Retries A's refusals with a revised prompt (variants R1, R2). |
 | `EXPERIMENT_DESIGN.md` | Design, GraphRAG fairness criteria, limitations. |
 | `FROZEN_SPEC.md` | Method fixed before the held-out test (git tag `frozen-before-heldout`). |
-| `results/` | Outputs of every run (see below). |
+| `Results/` | Outputs of every run (see below). |
 
 ## Setup
 
