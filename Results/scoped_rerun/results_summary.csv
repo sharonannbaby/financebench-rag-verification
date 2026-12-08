@@ -1,0 +1,5 @@
+pipeline,faithfulness,answer_relevancy,correctness,coverage,answers_changed,abstained_by_layer,avg_tokens,avg_llm_calls,avg_latency_s,cost_per_1000_eur,correctness_answered,faithfulness_answered,untraceable_number_rate,n_answered,numeric_acc_any,numeric_acc_final,n_numeric,numeric_acc_final_answered
+A: Basic RAG,0.805,0.673,0.663,0.78,0,0,1613.973,1.0,1.954,0.253,0.803,0.786,0.0,117,0.766,0.701,77,0.73
+B: Prompt verification,0.815,0.675,0.67,0.78,3,0,3105.193,1.8,5.255,0.533,0.812,0.798,0.0,117,0.779,0.714,77,0.743
+C: Rule verification,0.805,0.673,0.663,0.78,0,0,1613.973,1.0,1.963,0.253,0.803,0.786,0.0,117,0.766,0.701,77,0.73
+D: Combined verification,0.811,0.675,0.67,0.78,3,0,3095.32,1.8,4.876,0.524,0.812,0.794,0.0,117,0.779,0.714,77,0.743

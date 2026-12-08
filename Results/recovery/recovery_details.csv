@@ -1,0 +1,565 @@
+question,reference,variant,draft_A,response,refused,untraceable_number,extra_tokens,extra_cost_eur,extra_latency_s,a_correctness,a_refusal_was_correct,a_refusal_kind,correctness,outcome
+"Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.","No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1980,0.00026113049999999994,0.9255668669993611,0.0,False,wrong_refusal,0.0,still_refused
+"Does 3M have a reasonably healthy liquidity profile based on its quick ratio for Q2 of FY2023? If the quick ratio is not relevant to measure liquidity, please state that and explain why.","No. The quick ratio for 3M was 0.96 by Jun'23 close, which needs a bit of an improvement to touch the 1x mark",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,2773,0.00036461699999999997,0.727102386000297,0.0,False,wrong_refusal,0.0,still_refused
+Does Adobe have an improving Free cashflow conversion as of FY2022?,"Yes, the FCF conversion (using net income as the denominator) for Adobe has improved by ~13% from 143% in 2021 to 156% in 2022",R1_prompt_only,Not stated in the provided context.,"To determine if Adobe has an improving Free Cash Flow (FCF) conversion as of FY2022, we first need to calculate the Free Cash Flow for FY2022 and compare it to previous years.
+
+Free Cash Flow is typically calculated as:
+
+\[ \text{Free Cash Flow} = \text{Net Cash Provided by Operating Activities} - \text{Capital Expenditures} \]
+
+From the provided context:
+
+1. **Net Cash Provided by Operating Activities for FY2022**: $7,838 million
+2. **Capital Expenditures** (Purchases of property and equipment) for FY2022: $442 million
+
+Now, we can calculate the Free Cash Flow for FY2022:
+
+\[ \text{FCF}_{2022} = 7,838 - 442 = 7,396 \text{ million} \]
+
+Next, we need to calculate the Free Cash Flow for the previous years (FY2021 and FY2020) using the same formula.
+
+For FY2021:
+- **Net Cash Provided by Operating Activities**: $7,230 million
+- **Capital Expenditures**: $348 million
+
+\[ \text{FCF}_{2021} = 7,230 - 348 = 6,882 \text{ million} \]
+
+For FY2020:
+- **Net Cash Provided by Operating Activities**: $5,727 million
+- **Capital Expenditures**: $419 million
+
+\[ \text{FCF}_{2020} = 5,727 - 419 = 5,308 \text{ million} \]
+
+Now we have the Free Cash Flow for the three years:
+- FY2022: $7,396 million
+- FY2021: $6,882 million
+- FY2020: $5,308 million
+
+To assess whether Adobe has an improving Free Cash Flow conversion, we can observe the trend in Free Cash Flow:
+
+- From FY2020 to FY2021, Free Cash Flow increased from $5,308 million to $6,882 million.
+- From FY2021 to FY2022, Free Cash Flow increased from $6,882 million to $7,396 million.
+
+Since Free Cash Flow has increased each year, we can conclude that Adobe has an improving Free Cash Flow conversion as of FY2022. 
+
+**Answer**: Yes, Adobe has an improving Free Cash Flow conversion as of FY2022, with Free Cash Flow increasing from $5,308 million in FY2020 to $6,882 million in FY2021, and further to $7,396 million in FY2022.",False,False,2108,0.00048493799999999997,6.2760495980001,0.0,False,wrong_refusal,1.0,recovered_correct
+Does Adobe have an improving Free cashflow conversion as of FY2022?,"Yes, the FCF conversion (using net income as the denominator) for Adobe has improved by ~13% from 143% in 2021 to 156% in 2022",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To determine if Adobe has an improving Free Cash Flow (FCF) conversion as of FY2022, we first need to calculate the Free Cash Flow for FY2022 and compare it to previous years.
+
+Free Cash Flow is typically calculated as:
+
+\[ \text{Free Cash Flow} = \text{Net Cash Provided by Operating Activities} - \text{Capital Expenditures} \]
+
+From the provided context:
+
+1. **Net Cash Provided by Operating Activities for FY2022**: $7,838 million
+2. **Capital Expenditures** (Purchases of property and equipment) for FY2022: $442 million
+
+Now, we can calculate the Free Cash Flow for FY2022:
+
+\[ \text{FCF}_{2022} = 7,838 - 442 = 7,396 \text{ million} \]
+
+Next, we need to calculate the Free Cash Flow for the previous years (FY2021 and FY2020) using the same method.
+
+For FY2021:
+- **Net Cash Provided by Operating Activities**: $7,230 million
+- **Capital Expenditures**: $348 million
+
+\[ \text{FCF}_{2021} = 7,230 - 348 = 6,882 \text{ million} \]
+
+For FY2020:
+- **Net Cash Provided by Operating Activities**: $5,727 million
+- **Capital Expenditures**: $419 million
+
+\[ \text{FCF}_{2020} = 5,727 - 419 = 5,308 \text{ million} \]
+
+Now we have the Free Cash Flow for the three years:
+- FY2022: $7,396 million
+- FY2021: $6,882 million
+- FY2020: $5,308 million
+
+To assess whether Adobe has an improving Free Cash Flow conversion, we can observe the trend in Free Cash Flow:
+
+- From FY2020 to FY2021, Free Cash Flow increased from $5,308 million to $6,882 million.
+- From FY2021 to FY2022, Free Cash Flow increased from $6,882 million to $7,396 million.
+
+Since Free Cash Flow has increased each year, we can conclude that Adobe has an improving Free Cash Flow conversion as of FY2022. 
+
+**Answer**: Yes, Adobe has an improving Free Cash Flow conversion as of FY2022. Free Cash Flow increased from $5,308 million in FY2020 to $6,882 million in FY2021, and further to $7,396 million in FY2022.",False,False,2107,0.000484416,6.78980691400011,0.0,False,wrong_refusal,1.0,recovered_correct
+What was the key agenda of the AMCOR's 8k filing dated 1st July 2022?,"Amcor Finance (USA), Inc. and Amcor Flexibles North America, Inc., entered into supplemental indentures relating to Guaranteed Senior Notes due 2026 and 2028. This involved the substitution of the Substitute Issuer (Amcor Flexibles North America) for the Former Issuer (Amcor Finance) and the assumption of covenants under the indentures. (In essence a novation agreement)",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1678,0.00022171949999999998,0.8124801499998284,0.0,False,wrong_refusal,0.0,still_refused
+What was the key agenda of the AMCOR's 8k filing dated 1st July 2022?,"Amcor Finance (USA), Inc. and Amcor Flexibles North America, Inc., entered into supplemental indentures relating to Guaranteed Senior Notes due 2026 and 2028. This involved the substitution of the Substitute Issuer (Amcor Flexibles North America) for the Former Issuer (Amcor Finance) and the assumption of covenants under the indentures. (In essence a novation agreement)",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1678,0.00022171949999999998,0.7503430729993852,0.0,False,wrong_refusal,0.0,still_refused
+"Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump),R1_prompt_only,"Not stated in the provided context. 
+
+The quick ratio is not mentioned in the financial statements provided, and it typically requires specific data on current assets and current liabilities that exclude inventory. Since the context does not provide the necessary breakdown of current assets to calculate the quick ratio, it cannot be determined whether it has improved or declined.","To determine whether Amcor's quick ratio has improved or declined between FY2023 and FY2022, we first need to calculate the quick ratio for both years. The quick ratio is calculated using the formula:
+
+\[
+\text{Quick Ratio} = \frac{\text{Current Assets} - \text{Inventories}}{\text{Current Liabilities}}
+\]
+
+From the provided context, we have the following data:
+
+### For FY2023:
+- Current Assets: $5,308 million
+- Inventories: 
+  - Raw materials and supplies: $992 million
+  - Work in process and finished goods: $1,221 million
+  - Total Inventories: $992 + $1,221 = $2,213 million
+- Current Liabilities: $4,476 million
+
+Calculating the quick assets for FY2023:
+\[
+\text{Quick Assets} = \text{Current Assets} - \text{Inventories} = 5,308 - 2,213 = 3,095 \text{ million}
+\]
+
+Now, calculating the quick ratio for FY2023:
+\[
+\text{Quick Ratio}_{2023} = \frac{3,095}{4,476} \approx 0.691
+\]
+
+### For FY2022:
+- Current Assets: $5,853 million
+- Inventories: 
+  - Raw materials and supplies: $1,114 million
+  - Work in process and finished goods: $1,325 million
+  - Total Inventories: $1,114 + $1,325 = $2,439 million
+- Current Liabilities: $5,103 million
+
+Calculating the quick assets for FY2022:
+\[
+\text{Quick Assets} = \text{Current Assets} - \text{Inventories} = 5,853 - 2,439 = 3,414 \text{ million}
+\]
+
+Now, calculating the quick ratio for FY2022:
+\[
+\text{Quick Ratio}_{2022} = \frac{3,414}{5,103} \approx 0.669
+\]
+
+### Conclusion:
+- Quick Ratio FY2023: approximately 0.691
+- Quick Ratio FY2022: approximately 0.669
+
+The quick ratio has improved from FY2022 to FY2023. 
+
+Thus, the answer is:
+Amcor's quick ratio has improved between FY2023 and FY2022, increasing from approximately 0.669 to approximately 0.691.",False,False,2330,0.000507645,6.3809866040001,0.5,False,wrong_refusal,1.0,recovered_correct
+"Has AMCOR's quick ratio improved or declined between FY2023 and FY2022? If the quick ratio is not something that a financial analyst would ask about a company like this, then state that and explain why.",The quick ratio has slightly improved from 0.67 times to 0.69 times between FY 2023 and FY 2022.(3.4% jump),R2_prompt_plus_more_chunks,"Not stated in the provided context. 
+
+The quick ratio is not mentioned in the financial statements provided, and it typically requires specific data on current assets and current liabilities that exclude inventory. Since the context does not provide the necessary breakdown of current assets to calculate the quick ratio, it cannot be determined whether it has improved or declined.","To determine whether Amcor's quick ratio has improved or declined between FY2023 and FY2022, we first need to calculate the quick ratio for both years. The quick ratio is calculated using the formula:
+
+\[
+\text{Quick Ratio} = \frac{\text{Current Assets} - \text{Inventories}}{\text{Current Liabilities}}
+\]
+
+From the provided context, we have the following data:
+
+**For FY2023:**
+- Current Assets: $5,308 million
+- Inventories: $2,213 million (sum of raw materials and supplies $992 million and work in process and finished goods $1,221 million)
+- Current Liabilities: $4,476 million
+
+**For FY2022:**
+- Current Assets: $5,853 million
+- Inventories: $2,439 million (sum of raw materials and supplies $1,114 million and work in process and finished goods $1,325 million)
+- Current Liabilities: $5,103 million
+
+Now, we can calculate the quick ratios for both years.
+
+**Quick Ratio for FY2023:**
+\[
+\text{Quick Ratio}_{2023} = \frac{5,308 - 2,213}{4,476} = \frac{3,095}{4,476} \approx 0.691
+\]
+
+**Quick Ratio for FY2022:**
+\[
+\text{Quick Ratio}_{2022} = \frac{5,853 - 2,439}{5,103} = \frac{3,414}{5,103} \approx 0.669
+\]
+
+Now, we compare the quick ratios:
+- FY2023 Quick Ratio: 0.691
+- FY2022 Quick Ratio: 0.669
+
+Since 0.691 is greater than 0.669, we can conclude that Amcor's quick ratio has improved from FY2022 to FY2023.
+
+**Answer:** Amcor's quick ratio has improved between FY2023 and FY2022, increasing from approximately 0.669 to 0.691.",False,False,3420,0.0006158295,4.958403700000417,0.5,False,wrong_refusal,1.0,recovered_correct
+"What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?","Amcor completed these acquisitions during FY2023:
+-100% equity interest of a flexibles manufacturing company in the Czech Republic
+- 100% equity interest in a medical device packaging manufacturing site in
+Shanghai, China.
+-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein
+packaging machines.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1931,0.000254736,0.5188317840002128,0.0,False,wrong_refusal,0.0,still_refused
+"What are major acquisitions that AMCOR has done in FY2023, FY2022 and FY2021?","Amcor completed these acquisitions during FY2023:
+-100% equity interest of a flexibles manufacturing company in the Czech Republic
+- 100% equity interest in a medical device packaging manufacturing site in
+Shanghai, China.
+-acquisition of a New Zealand-based leading manufacturer of state-of-the-art, automated protein
+packaging machines.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,2972,0.0003905865,0.7190384149998863,0.0,False,wrong_refusal,0.0,still_refused
+What is the nature & purpose of AMCOR's restructuring liability as oF Q2 of FY2023 close?,87% of the total restructuring liability is related Employee liabilities.,R1_prompt_only,Not stated in the provided context.,"The nature of Amcor's restructuring liability as of December 31, 2022, primarily relates to costs associated with employee, fixed asset-related, and other costs stemming from restructuring activities. The purpose of this liability is to account for the anticipated expenses that the company expects to incur as part of its restructuring efforts, which are largely influenced by the ongoing Russia-Ukraine conflict and previous integration activities from the acquisition of Bemis operations.
+
+As of December 31, 2022, the liability balance for restructuring costs was $93 million, broken down into:
+
+- Employee Costs: $81 million
+- Fixed Asset Related Costs: $2 million
+- Other Costs: $10 million
+
+The company expects that the majority of this liability will be settled within the next twelve months, indicating a focus on addressing these restructuring costs in the near term.",False,False,831,0.00017421749999999998,2.3875582179998673,0.0,False,wrong_refusal,0.5,recovered_partial
+What is the nature & purpose of AMCOR's restructuring liability as oF Q2 of FY2023 close?,87% of the total restructuring liability is related Employee liabilities.,R2_prompt_plus_more_chunks,Not stated in the provided context.,"The nature of Amcor's restructuring liability as of December 31, 2022, primarily relates to costs associated with employee, fixed asset-related, and other costs stemming from restructuring activities. The purpose of this liability is to account for the anticipated expenses that the company expects to incur as part of its restructuring efforts, which are largely influenced by the ongoing Russia-Ukraine conflict and previous integration activities from the acquisition of Bemis operations.
+
+As of December 31, 2022, the liability balance for restructuring costs was $93 million, broken down into:
+
+- Employee Costs: $81 million
+- Fixed Asset Related Costs: $2 million
+- Other Costs: $10 million
+
+The company expects that the majority of this liability will be settled within the next twelve months, indicating a focus on addressing these restructuring costs in the near term.",False,False,831,0.00017421749999999998,2.760017708000305,0.0,False,wrong_refusal,0.5,recovered_partial
+"Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.","Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",R1_prompt_only,Not stated in the provided context.,"To determine AMD's liquidity profile based on its quick ratio for FY22, we first need to calculate the quick ratio. The quick ratio is calculated using the formula:
+
+\[
+\text{Quick Ratio} = \frac{\text{Current Assets} - \text{Inventories}}{\text{Current Liabilities}}
+\]
+
+From the provided context, we have the following values for FY22:
+
+- Current Assets: $15,019 million
+- Inventories: $3,771 million
+- Current Liabilities: $6,369 million
+
+Now, we can calculate the quick ratio:
+
+1. Subtract inventories from current assets:
+   \[
+   \text{Current Assets} - \text{Inventories} = 15,019 - 3,771 = 11,248 \text{ million}
+   \]
+
+2. Now, divide by current liabilities:
+   \[
+   \text{Quick Ratio} = \frac{11,248}{6,369} \approx 1.76
+   \]
+
+A quick ratio of approximately 1.76 indicates that AMD has $1.76 in liquid assets for every $1.00 of current liabilities. This suggests that AMD has a reasonably healthy liquidity profile, as a quick ratio above 1 generally indicates that a company can cover its short-term obligations without relying on the sale of inventory. 
+
+Therefore, based on the calculated quick ratio, AMD does have a reasonably healthy liquidity profile for FY22.",False,False,1901,0.000365139,3.850815932999467,0.0,False,wrong_refusal,1.0,recovered_correct
+"Does AMD have a reasonably healthy liquidity profile based on its quick ratio for FY22? If the quick ratio is not relevant to measure liquidity, please state that and explain why.","Yes. The quick ratio is 1.57, calculated as (cash and cash equivalents+Short term investments+Accounts receivable, net+receivables from related parties)/ (current liabilities).",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To determine AMD's liquidity profile based on its quick ratio for FY22, we first need to calculate the quick ratio. The quick ratio is calculated using the formula:
+
+\[
+\text{Quick Ratio} = \frac{\text{Current Assets} - \text{Inventories}}{\text{Current Liabilities}}
+\]
+
+From the provided context, we have the following values for FY22:
+
+- Current Assets: $15,019 million
+- Inventories: $3,771 million
+- Current Liabilities: $6,369 million
+
+Now, we can calculate the quick ratio:
+
+1. Calculate the liquid assets (current assets minus inventories):
+   \[
+   \text{Liquid Assets} = 15,019 - 3,771 = 11,248 \text{ million}
+   \]
+
+2. Now, calculate the quick ratio:
+   \[
+   \text{Quick Ratio} = \frac{11,248}{6,369} \approx 1.76
+   \]
+
+A quick ratio of approximately 1.76 indicates that AMD has $1.76 in liquid assets for every $1.00 of current liabilities. This suggests that AMD has a reasonably healthy liquidity profile, as a quick ratio above 1 generally indicates that a company can cover its short-term obligations without relying on the sale of inventory.
+
+Therefore, based on the calculated quick ratio, AMD does have a reasonably healthy liquidity profile for FY22.",False,False,3388,0.000557235,3.901355427999988,0.0,False,wrong_refusal,1.0,recovered_correct
+"What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.",The decrease in AMD's operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition,R1_prompt_only,Not stated in the provided context.,"The operating margin change for AMD in FY22 was primarily driven by lower revenue and higher operating expenses. Specifically, the operating income for 2022 was $1.3 billion, compared to $3.6 billion in 2021, indicating a significant decrease in operating income. This decrease was attributed to the amortization of intangible assets associated with the Xilinx acquisition, as well as the overall challenging market conditions that affected revenue.
+
+Operating margin, which is calculated as operating income divided by net revenue, may not be the most useful metric for AMD in this context due to the significant impact of one-time costs related to acquisitions and the variability in revenue driven by market conditions. The fluctuations in operating income and expenses can distort the operating margin, making it less reflective of the company's ongoing operational performance. Therefore, while operating margin can provide insights, it should be considered alongside other metrics and qualitative factors to gain a comprehensive understanding of AMD's financial health.",False,False,1825,0.00031176449999999997,2.5444124779996855,0.0,False,wrong_refusal,1.0,recovered_correct
+"What drove operating margin change as of the FY22 for AMD? If operating margin is not a useful metric for a company like this, then please state that and explain why.",The decrease in AMD's operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition,R2_prompt_plus_more_chunks,Not stated in the provided context.,"The operating margin change for AMD in FY22 was primarily driven by a decrease in operating income, which fell to $1.3 billion in 2022 from $3.6 billion in 2021. This decline in operating income was attributed to lower revenue and higher operating expenses. Specifically, the context mentions that the decrease in operating income was primarily driven by amortization of intangible assets associated with the Xilinx acquisition, as well as the impact of challenging market conditions and significant inventory corrections.
+
+To calculate the operating margin for FY22, we can use the formula:
+
+Operating Margin = Operating Income / Net Revenue
+
+For FY22:
+- Operating Income = $1.3 billion
+- Net Revenue = $23.6 billion
+
+Operating Margin = $1.3 billion / $23.6 billion = 0.0551 or 5.51%
+
+For FY21:
+- Operating Income = $3.6 billion
+- Net Revenue = $16.4 billion
+
+Operating Margin = $3.6 billion / $16.4 billion = 0.2195 or 21.95%
+
+The significant drop in operating margin from 21.95% in FY21 to 5.51% in FY22 indicates that the company's profitability relative to its revenue has decreased sharply, primarily due to the factors mentioned above.
+
+In conclusion, the operating margin is a useful metric for AMD as it reflects the company's efficiency in managing its operating expenses relative to its revenue. However, it is important to consider the context of significant acquisitions and market conditions that can impact these figures.",False,False,3507,0.0005813775,4.45362292900063,0.0,False,wrong_refusal,1.0,recovered_correct
+Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?,There are none,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1736,0.00022928849999999994,0.6653687530006209,1.0,True,correct_abstention,1.0,kept_correct
+Which debt securities are registered to trade on a national securities exchange under American Express' name as of 2022?,There are none,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3516,0.00046157850000000004,0.6456675049994374,1.0,True,correct_abstention,1.0,kept_correct
+"Does AMEX have an improving operating margin profile as of 2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",Performance is not measured through operating margin,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1793,0.00023672699999999994,0.6533320420003292,1.0,True,correct_abstention,1.0,kept_correct
+"Does AMEX have an improving operating margin profile as of 2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",Performance is not measured through operating margin,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3152,0.0004140765,0.7349522869999419,1.0,True,correct_abstention,1.0,kept_correct
+"What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",Performance is not measured through gross margin,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1489,0.000197055,0.6819502789994658,1.0,True,correct_abstention,1.0,kept_correct
+"What drove gross margin change as of the FY2022 for American Express? If gross margin is not a useful metric for a company like this, then please state that and explain why.",Performance is not measured through gross margin,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3358,0.0004409595,0.6636290180003925,1.0,True,correct_abstention,1.0,kept_correct
+What was the largest liability in American Express's Balance Sheet in 2022?,Customer deposits,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,2023,0.000266742,0.6165952490000564,0.0,False,wrong_refusal,0.0,still_refused
+What was the largest liability in American Express's Balance Sheet in 2022?,Customer deposits,R2_prompt_plus_more_chunks,Not stated in the provided context.,"The largest liability in American Express's Balance Sheet in 2022 was ""Customer deposits,"" which amounted to $110,239 million.",False,False,3903,0.000519912,0.9683365930004584,0.0,False,wrong_refusal,1.0,recovered_correct
+Has Boeing reported any materially important ongoing legal battles from FY2022?,Yes. Multiple lawsuits have been filed against Boeing resulting from a 2018 Lion Air crash and a 2019 Ethiopian Airlines crash.,R1_prompt_only,Not stated in the provided context.,"Yes, Boeing has reported ongoing legal battles related to the accidents of Lion Air Flight 610 and Ethiopian Airlines Flight 302. Additionally, in 2021, Boeing entered into a Deferred Prosecution Agreement with the U.S. Department of Justice regarding the evaluation of the 737 MAX by the FAA, and there was a proposed settlement with plaintiffs in a shareholder derivative lawsuit. These matters indicate that Boeing is involved in significant legal proceedings that could impact its financial position.",False,False,2028,0.00030067199999999993,1.4006736520004779,0.0,False,wrong_refusal,1.0,recovered_correct
+Has Boeing reported any materially important ongoing legal battles from FY2022?,Yes. Multiple lawsuits have been filed against Boeing resulting from a 2018 Lion Air crash and a 2019 Ethiopian Airlines crash.,R2_prompt_plus_more_chunks,Not stated in the provided context.,"Yes, Boeing has reported ongoing legal battles from FY2022. Specifically, multiple legal actions have been filed against the company as a result of the October 29, 2018 accident of Lion Air Flight 610 and the March 10, 2019 accident of Ethiopian Airlines Flight 302. Additionally, during 2021, Boeing entered into a Deferred Prosecution Agreement with the U.S. Department of Justice regarding the evaluation of the 737 MAX by the Federal Aviation Administration (FAA) and proposed a settlement with plaintiffs in a shareholder derivative lawsuit. Furthermore, in September 2022, Boeing settled a previously disclosed investigation by the Securities and Exchange Commission related to the 737 MAX accidents, which resulted in an earnings charge.",False,False,3339,0.0004928984999999999,2.1203357960002904,0.0,False,wrong_refusal,1.0,recovered_correct
+"Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.","Yes. Boeing has an improving gross margin profile as of FY2022. Gross profit improved from $3,017 million in FY2021 to $3,502 million in FY2022. Gross margin % improved from 4.8% in FY2021 to 5.3% in FY2022.",R1_prompt_only,Not stated in the provided context.,"To determine if Boeing has an improving gross margin profile as of FY2022, we need to calculate the gross margin for the years provided and analyze the trend.
+
+Gross margin can be calculated using the formula:
+
+\[
+\text{Gross Margin} = \frac{\text{Total Revenues} - \text{Total Costs and Expenses}}{\text{Total Revenues}}
+\]
+
+From the context, we have the following data for FY2022:
+
+- Total Revenues: $66,608 million
+- Total Costs and Expenses: $63,106 million
+
+Calculating the gross margin for FY2022:
+
+\[
+\text{Gross Margin} = \frac{66,608 - 63,106}{66,608} = \frac{3,502}{66,608} \approx 0.0526 \text{ or } 5.26\%
+\]
+
+Now, let's calculate the gross margin for the previous years (FY2021 and FY2020) using the same formula.
+
+For FY2021:
+
+- Total Revenues: $62,286 million
+- Total Costs and Expenses: $59,269 million
+
+\[
+\text{Gross Margin} = \frac{62,286 - 59,269}{62,286} = \frac{3,017}{62,286} \approx 0.0484 \text{ or } 4.84\%
+\]
+
+For FY2020:
+
+- Total Revenues: $58,158 million
+- Total Costs and Expenses: $63,843 million
+
+\[
+\text{Gross Margin} = \frac{58,158 - 63,843}{58,158} = \frac{-5,685}{58,158} \approx -0.0977 \text{ or } -9.77\%
+\]
+
+Now, summarizing the gross margins:
+
+- FY2020: -9.77%
+- FY2021: 4.84%
+- FY2022: 5.26%
+
+From this analysis, we can see that Boeing's gross margin improved from -9.77% in FY2020 to 4.84% in FY2021, and further improved to 5.26% in FY2022. Therefore, Boeing does have an improving gross margin profile as of FY2022.",False,False,2160,0.000469017,5.9709216450000895,0.0,False,wrong_refusal,1.0,recovered_correct
+"Does Boeing have an improving gross margin profile as of FY2022? If gross margin is not a useful metric for a company like this, then state that and explain why.","Yes. Boeing has an improving gross margin profile as of FY2022. Gross profit improved from $3,017 million in FY2021 to $3,502 million in FY2022. Gross margin % improved from 4.8% in FY2021 to 5.3% in FY2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,2956,0.00038849849999999993,0.6597273390007103,0.0,False,wrong_refusal,0.0,still_refused
+Who are the primary customers of Boeing as of FY2022?,Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1652,0.0002183265,0.5819871129997409,0.0,False,wrong_refusal,0.0,still_refused
+Who are the primary customers of Boeing as of FY2022?,Boeing's primary customers as of FY2022 are a limited number of commercial airlines and the US government. The US government accounted for 40% of Boeing's total revenues in FY2022.,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,2930,0.0003851055,0.6234416219995182,0.0,False,wrong_refusal,0.0,still_refused
+Is CVS Health a capital-intensive business based on FY2022 data?,"Yes, CVS Health requires an extensive asset base to operate, which is evident from its ROA of only 1.82% in 2022 and 3.39% in 2021, though it should be noted that a significant portion of this asset base is goodwill, and CVS's fixed assets/total assets ratio is on the lower side of 5.6%.",R1_prompt_only,Not stated in the provided context.,"To determine if CVS Health is a capital-intensive business based on FY2022 data, we can analyze the company's total liabilities and shareholders' equity, as well as its long-term debt.
+
+1. **Total Liabilities (FY2022)**: $156,960 million
+2. **Long-term Debt (FY2022)**: $50,476 million
+3. **Total Shareholders' Equity (FY2022)**: $71,315 million
+
+A capital-intensive business typically has significant investments in fixed assets and high levels of debt relative to equity. 
+
+- The long-term debt of $50,476 million is a substantial portion of the total liabilities.
+- The ratio of long-term debt to total shareholders' equity can be calculated as follows:
+
+   \[
+   \text{Long-term Debt to Equity Ratio} = \frac{\text{Long-term Debt}}{\text{Total Shareholders' Equity}} = \frac{50,476}{71,315} \approx 0.707
+   \]
+
+This ratio of approximately 0.707 indicates that CVS Health has a significant amount of debt compared to its equity, which is characteristic of capital-intensive businesses.
+
+Additionally, the total liabilities of $156,960 million compared to total shareholders' equity of $71,315 million suggests that CVS Health relies heavily on debt financing.
+
+Based on this analysis, CVS Health can be considered a capital-intensive business due to its significant long-term debt and the high ratio of liabilities to equity.",False,False,2019,0.00038132099999999995,3.5185460520006018,0.0,False,wrong_refusal,0.5,recovered_partial
+Is CVS Health a capital-intensive business based on FY2022 data?,"Yes, CVS Health requires an extensive asset base to operate, which is evident from its ROA of only 1.82% in 2022 and 3.39% in 2021, though it should be noted that a significant portion of this asset base is goodwill, and CVS's fixed assets/total assets ratio is on the lower side of 5.6%.",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To determine if CVS Health is a capital-intensive business based on FY2022 data, we can look at the company's total assets and property and equipment.
+
+1. **Total Assets (FY2022)**: $228,275 million
+2. **Property and Equipment (FY2022)**: $12,873 million
+
+A capital-intensive business typically has a high proportion of its assets tied up in property, plant, and equipment relative to its total assets. 
+
+To calculate the ratio of property and equipment to total assets:
+
+\[
+\text{Ratio} = \frac{\text{Property and Equipment}}{\text{Total Assets}} = \frac{12,873}{228,275} \approx 0.0564 \text{ or } 5.64\%
+\]
+
+This ratio indicates that approximately 5.64% of CVS Health's total assets are in property and equipment. 
+
+In general, a capital-intensive business would have a significantly higher percentage of its assets in property and equipment. Therefore, based on the FY2022 data, CVS Health does not appear to be a capital-intensive business. 
+
+**Answer**: No, CVS Health is not a capital-intensive business based on FY2022 data, as only approximately 5.64% of its total assets are in property and equipment.",False,False,3572,0.000570285,3.4083717359999355,0.0,False,wrong_refusal,0.5,recovered_partial
+Are JnJ's FY2022 financials that of a high growth company?,"No, JnJ's FY2022 financials are not of a high growth company as sales grew by 1.3% in FY2022.",R1_prompt_only,Not stated in the provided context.,"To determine if Johnson & Johnson's (JnJ) FY2022 financials reflect those of a high growth company, we can analyze the sales growth rates and other relevant financial metrics.
+
+1. **Sales Growth**: 
+   - In 2022, JnJ reported worldwide sales of $94.9 billion, which represents an increase of **1.3%** compared to the previous year (2021), where the growth was **13.6%**. 
+   - The U.S. sales increased by **3.0%** in 2022, while international sales decreased by **0.6%**.
+
+2. **Historical Growth Rates**:
+   - The five-year compound annual growth rate (CAGR) for worldwide sales is **4.4%**.
+   - The ten-year CAGR for worldwide sales is **3.5%**.
+
+3. **Comparison to High Growth Standards**:
+   - High growth companies typically exhibit sales growth rates significantly above the average market growth rates, often in the double digits.
+   - JnJ's growth of **1.3%** in 2022 and **4.4%** over five years does not align with the characteristics of a high growth company, especially when compared to the previous year's growth of **13.6%**.
+
+4. **Profitability**:
+   - Despite the modest growth, JnJ's net earnings for 2022 were **$17.941 billion**, which indicates strong profitability, but profitability alone does not define high growth.
+
+In conclusion, based on the sales growth rates and historical performance, JnJ's FY2022 financials do not reflect those of a high growth company. The growth rates are relatively low compared to typical high growth benchmarks.",False,False,2346,0.00044670150000000004,4.153658934000305,0.0,False,wrong_refusal,1.0,recovered_correct
+Are JnJ's FY2022 financials that of a high growth company?,"No, JnJ's FY2022 financials are not of a high growth company as sales grew by 1.3% in FY2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To determine if Johnson & Johnson's (J&J) FY2022 financials reflect those of a high growth company, we can analyze the sales growth and earnings performance.
+
+1. **Sales Growth**: 
+   - In 2022, J&J reported worldwide sales of $94.9 billion, which represented an increase of **1.3%** compared to the previous year (2021), which had a much higher growth rate of **13.6%**. 
+   - The sales growth in 2022 was primarily driven by volume (6.9%), but was negatively impacted by price (-0.8%) and currency effects (-4.8%).
+
+2. **Earnings Performance**:
+   - Earnings before provision for taxes on income decreased from **$22.8 billion** in 2021 to **$21.7 billion** in 2022, indicating a decline in profitability.
+   - The net earnings also decreased from **$20.9 billion** in 2021 to **$17.9 billion** in 2022.
+
+3. **Comparison with High Growth Indicators**:
+   - High growth companies typically exhibit strong and consistent revenue growth rates, often in the double digits. J&J's 1.3% growth in 2022 is significantly lower than what is generally expected from high growth companies.
+   - Additionally, the decline in earnings further suggests challenges in maintaining growth momentum.
+
+In conclusion, based on the sales growth rate of 1.3% and the decline in earnings, J&J's FY2022 financials do not reflect those of a high growth company.",False,False,2547,0.00046197,4.115209931000209,0.0,False,wrong_refusal,1.0,recovered_correct
+"What drove gross margin change as of FY2022 for JnJ? If gross margin is not a useful metric for a company like this, then please state that and explain why.","For FY22, JnJ had changes in gross margin due to: One-time COVID-19 vaccine manufacturing exit related costs, Currency impacts in the Pharmaceutical segment, Commodity inflation in the MedTech and Consumer Health segments, partially offset by Supply chain benefits in the Consumer Health segment.",R1_prompt_only,Not stated in the provided context.,"The gross margin change for Johnson & Johnson (JnJ) in FY2022 was influenced by several factors related to the cost of products sold. Specifically, the increase in the cost of products sold was driven by:
+
+1. **One-time COVID-19 vaccine manufacturing exit related costs**: These costs likely impacted the overall expenses associated with production, thereby affecting the gross margin.
+   
+2. **Currency impacts in the Pharmaceutical segment**: Fluctuations in currency exchange rates can affect the costs of goods sold, particularly for a company with international operations.
+
+3. **Commodity inflation in the MedTech and Consumer Health segments**: Rising costs of raw materials and other commodities can lead to higher production costs, which in turn can reduce gross margins.
+
+These factors contributed to the overall increase in costs, which can negatively impact gross margin, a key metric that reflects the efficiency of production and pricing strategies. 
+
+If gross margin is not a useful metric for a company like JnJ, it could be argued that the diverse nature of its business segments (Pharmaceutical, MedTech, and Consumer Health) makes it challenging to assess overall performance solely through gross margin. Each segment may have different cost structures and pricing strategies, which can distort the overall gross margin figure. Therefore, a more comprehensive analysis considering segment-specific performance and other financial metrics may be necessary for a complete understanding of the company's financial health.",False,False,2215,0.00039789450000000004,3.5047996029998103,0.0,False,wrong_refusal,1.0,recovered_correct
+"What drove gross margin change as of FY2022 for JnJ? If gross margin is not a useful metric for a company like this, then please state that and explain why.","For FY22, JnJ had changes in gross margin due to: One-time COVID-19 vaccine manufacturing exit related costs, Currency impacts in the Pharmaceutical segment, Commodity inflation in the MedTech and Consumer Health segments, partially offset by Supply chain benefits in the Consumer Health segment.",R2_prompt_plus_more_chunks,Not stated in the provided context.,"The gross margin change for Johnson & Johnson (J&J) in FY2022 was influenced by several factors related to the cost of products sold. The increase in the cost of products sold as a percentage of sales was driven by:
+
+1. **One-time COVID-19 vaccine manufacturing exit related costs**: These costs likely impacted the overall cost structure and reduced the gross margin.
+2. **Currency impacts in the Pharmaceutical segment**: Fluctuations in currency exchange rates can affect the costs of goods sold, particularly for a company with international operations.
+3. **Commodity inflation in the MedTech and Consumer Health segments**: Rising costs of raw materials and other inputs can lead to higher production costs, thereby affecting gross margins.
+
+These factors contributed to the overall increase in the cost of products sold, which can negatively impact gross margin. 
+
+Gross margin is a useful metric for a company like J&J because it provides insight into the efficiency of production and pricing strategies. It reflects how well the company can manage its production costs relative to its sales revenue, which is critical for understanding profitability in a competitive market.",False,False,2458,0.000407682,3.1434673450003174,0.0,False,wrong_refusal,1.0,recovered_correct
+"If JPM went bankrupted by the end by 2021 Q1 and liquidated all of its assets to pay its shareholders, how much could each shareholder get?",They could receive $66.56 per share.,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1529,0.00020227499999999997,0.6810123870000098,0.0,False,wrong_refusal,0.0,still_refused
+"If JPM went bankrupted by the end by 2021 Q1 and liquidated all of its assets to pay its shareholders, how much could each shareholder get?",They could receive $66.56 per share.,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1529,0.00020227499999999997,0.6385864849999052,0.0,False,wrong_refusal,0.0,still_refused
+"Are JPM's gross margins historically consistent (not fluctuating more than roughly 2% each year)? If gross margins are not a relevant metric for a company like this, then please state that and explain why.","Since JPM is a financial institution, gross margin is not a relevant metric.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1468,0.0001943145,0.5252918939995652,1.0,True,correct_abstention,1.0,kept_correct
+"Are JPM's gross margins historically consistent (not fluctuating more than roughly 2% each year)? If gross margins are not a relevant metric for a company like this, then please state that and explain why.","Since JPM is a financial institution, gross margin is not a relevant metric.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1468,0.0001943145,0.6052225980001822,1.0,True,correct_abstention,1.0,kept_correct
+Has Pepsico reported any materially important ongoing legal battles from FY2022 and FY2021?,"No, Pepsico is not involved in material legal battles.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1864,0.0002459925,0.5711783859997013,0.0,False,wrong_refusal,0.0,still_refused
+Has Pepsico reported any materially important ongoing legal battles from FY2022 and FY2021?,"No, Pepsico is not involved in material legal battles.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3146,0.00041329349999999997,0.5988671539998904,0.0,False,wrong_refusal,0.0,still_refused
+Did Pfizer grow its PPNE between FY20 and FY21?,"Yes, change in PPNE was positive year over year",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1832,0.0002418165,1.2481357189999471,0.0,False,wrong_refusal,0.0,still_refused
+Did Pfizer grow its PPNE between FY20 and FY21?,"Yes, change in PPNE was positive year over year",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To determine if Pfizer grew its ""Net income before allocation to noncontrolling interests"" (PPNE) between FY20 and FY21, we need to look at the values for those years.
+
+From the provided context:
+- Net income before allocation to noncontrolling interests for FY20: $9,195 million
+- Net income before allocation to noncontrolling interests for FY21: $22,025 million
+
+Now, we calculate the growth:
+
+Growth = FY21 PPNE - FY20 PPNE  
+Growth = $22,025 million - $9,195 million  
+Growth = $12,830 million
+
+Since the growth is positive, we can conclude that Pfizer did grow its PPNE between FY20 and FY21.
+
+Answer: Yes, Pfizer grew its PPNE from $9,195 million in FY20 to $22,025 million in FY21, an increase of $12,830 million.",False,False,3637,0.000547056,2.4869843139995282,0.0,False,wrong_refusal,1.0,recovered_correct
+Were there any potential events that are not in Pfizer's standard business operations that substantially increased net income in 2019?,"Yes, the gain on completion of Consumer Healthcare JV Transaction",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,2052,0.0002705265,0.660245099000349,0.0,False,wrong_refusal,0.0,still_refused
+Were there any potential events that are not in Pfizer's standard business operations that substantially increased net income in 2019?,"Yes, the gain on completion of Consumer Healthcare JV Transaction",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3453,0.00045335700000000004,0.6405985340006737,0.0,False,wrong_refusal,0.0,still_refused
+What are three main companies acquired by Pfizer mentioned in this 10K report?,"Trillium, Array, and Therachon",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,2000,0.00026374049999999995,0.7563192709994837,0.0,False,wrong_refusal,0.0,still_refused
+What are three main companies acquired by Pfizer mentioned in this 10K report?,"Trillium, Array, and Therachon",R2_prompt_plus_more_chunks,Not stated in the provided context.,"The three main companies acquired by Pfizer mentioned in the 10-K report are:
+
+1. **Array** - A commercial stage biopharmaceutical company focused on the discovery, development, and commercialization of targeted small molecule medicines to treat cancer and other diseases.
+2. **Therachon** - Acquired for a total fair value of $322 million, primarily for its lead asset targeting cancer therapies.
+3. **Trillium** - Acquired for a total consideration of $2.0 billion, focusing on therapies targeting cancer immune evasion pathways.",False,False,3565,0.0005082975000000001,2.0500886520003405,0.0,False,wrong_refusal,1.0,recovered_correct
+"As of Q2'2023, is Pfizer spinning off any large business segments?","Yes, it's spinning off Upjohn.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1717,0.000226809,0.6424264560000665,0.0,False,wrong_refusal,0.0,still_refused
+"As of Q2'2023, is Pfizer spinning off any large business segments?","Yes, it's spinning off Upjohn.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,2680,0.00035248049999999997,0.541560496000784,0.0,False,wrong_refusal,0.0,still_refused
+Which debt securities are registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023?,There are none,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1769,0.00023359500000000002,0.4934279269991748,1.0,True,correct_abstention,1.0,kept_correct
+Which debt securities are registered to trade on a national securities exchange under Ulta Beauty's name as of FY2023?,There are none,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1835,0.000242208,0.5362542279999616,1.0,True,correct_abstention,1.0,kept_correct
+What are major acquisitions that Ulta Beauty has done in FY2023 and FY2022?,Ulta Beauty did not make any acquisitions in FY2023 and FY2022.,R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1764,0.0002329425,0.685026101999938,0.0,False,wrong_refusal,0.0,still_refused
+What are major acquisitions that Ulta Beauty has done in FY2023 and FY2022?,Ulta Beauty did not make any acquisitions in FY2023 and FY2022.,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1830,0.0002415555,0.4879542369999399,0.0,False,wrong_refusal,0.0,still_refused
+What drove the reduction in SG&A expense as a percent of net sales in FY2023?,"Lower marketing expenses and leverage of incentive compensation due to higher sales. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1570,0.00020762549999999997,0.5965723120007169,0.0,False,wrong_refusal,0.0,still_refused
+What drove the reduction in SG&A expense as a percent of net sales in FY2023?,"Lower marketing expenses and leverage of incentive compensation due to higher sales. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1865,0.000246123,0.5352213280002616,0.0,False,wrong_refusal,0.0,still_refused
+What drove the increase in Ulta Beauty's merchandise inventories balance at end of FY2023?,"Increase in Merchandise inventories balance was driven by the opening of 47 new stores. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1824,0.00024077249999999997,0.5127618509995955,0.0,False,wrong_refusal,0.0,still_refused
+What drove the increase in Ulta Beauty's merchandise inventories balance at end of FY2023?,"Increase in Merchandise inventories balance was driven by the opening of 47 new stores. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1865,0.000246123,0.5597589349999907,0.0,False,wrong_refusal,0.0,still_refused
+What percent of Ulta Beauty's total spend on stock repurchases for FY 2023 occurred in Q4 of FY2023?,"36%. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R1_prompt_only,Not stated in the provided context.,"To determine the percentage of Ulta Beauty's total spend on stock repurchases for FY 2023 that occurred in Q4 of FY 2023, we need to look at the amounts spent on stock repurchases in both Q4 of FY 2022 and the total planned for FY 2023.
+
+From the context:
+- During the fourth quarter of fiscal 2022, the Company repurchased 722,457 shares at a cost of $328.1 million.
+- For fiscal 2023, the Company plans to repurchase approximately $900 million worth of shares.
+
+Now, we can calculate the percentage of the total FY 2023 repurchase amount that was spent in Q4 of FY 2022:
+
+\[
+\text{Percentage} = \left( \frac{\text{Q4 FY 2022 Repurchase}}{\text{Total FY 2023 Repurchase}} \right) \times 100
+\]
+
+Substituting the values:
+
+\[
+\text{Percentage} = \left( \frac{328.1 \text{ million}}{900 \text{ million}} \right) \times 100 \approx 36.5\%
+\]
+
+Therefore, the answer is:
+
+**36.5%**",False,False,2081,0.0003717945,4.53667385100016,0.0,False,wrong_refusal,0.5,recovered_partial
+What percent of Ulta Beauty's total spend on stock repurchases for FY 2023 occurred in Q4 of FY2023?,"36%. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,"To find the percentage of Ulta Beauty's total spend on stock repurchases for FY 2023 that occurred in Q4 of FY 2023, we need to look at the amounts spent in both periods.
+
+1. **Total stock repurchases for FY 2023**: approximately $900 million.
+2. **Stock repurchases in Q4 of FY 2022**: $328.1 million.
+
+Now, we calculate the percentage of the total FY 2023 stock repurchases that the Q4 FY 2022 repurchases represent:
+
+\[
+\text{Percentage} = \left( \frac{\text{Q4 FY 2022 Repurchases}}{\text{Total FY 2023 Repurchases}} \right) \times 100
+\]
+
+Substituting the values:
+
+\[
+\text{Percentage} = \left( \frac{328.1 \text{ million}}{900 \text{ million}} \right) \times 100 \approx 36.5\%
+\]
+
+Thus, the answer is:
+
+**36.5%** of Ulta Beauty's total spend on stock repurchases for FY 2023 occurred in Q4 of FY 2022.",False,False,2114,0.00037296899999999996,3.8197662820002733,0.0,False,wrong_refusal,0.5,recovered_partial
+Did Ulta Beauty's wages expense as a percent of net sales increase or decrease in FY2023?,"Wages expense as a percent of net sales increased in FY2023. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R1_prompt_only,Not stated in the provided context.,Not stated in the provided context.,True,False,1547,0.00020462399999999998,0.5365766439999788,0.0,False,wrong_refusal,0.0,still_refused
+Did Ulta Beauty's wages expense as a percent of net sales increase or decrease in FY2023?,"Wages expense as a percent of net sales increased in FY2023. The answer here assumes FY2023 refers to the 12 months ended on January 28, 2023 (although the company refers to this period as its fiscal 2022.",R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,1867,0.000246384,0.6110071819994118,0.0,False,wrong_refusal,0.0,still_refused
+"Does Verizon have a reasonably healthy liquidity profile based on its quick ratio for FY 2022? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",No. The quick ratio was approximately 0.54 for Verizon. It indicated that Verizon does not have a healthy liquidity profile.,R1_prompt_only,Not stated in the provided context.,"To determine Verizon's liquidity profile based on the quick ratio for FY 2022, we first need to calculate the quick ratio. The quick ratio is calculated using the formula:
+
+\[
+\text{Quick Ratio} = \frac{\text{Current Assets} - \text{Inventories}}{\text{Current Liabilities}}
+\]
+
+From the provided context, we have the following values for FY 2022:
+
+- Current Assets: $37,857 million
+- Inventories: $2,388 million
+- Current Liabilities: The sum of current liabilities is calculated as follows:
+  - Debt maturing within one year: $9,963 million
+  - Accounts payable and accrued liabilities: $23,977 million
+  - Current operating lease liabilities: $4,134 million
+  - Other current liabilities: $12,097 million
+
+Calculating total current liabilities:
+
+\[
+\text{Total Current Liabilities} = 9,963 + 23,977 + 4,134 + 12,097 = 50,171 \text{ million}
+\]
+
+Now, we can calculate the quick ratio:
+
+1. Calculate the adjusted current assets (subtract inventories from current assets):
+
+\[
+\text{Adjusted Current Assets} = 37,857 - 2,388 = 35,469 \text{ million}
+\]
+
+2. Now, calculate the quick ratio:
+
+\[
+\text{Quick Ratio} = \frac{35,469}{50,171} \approx 0.706
+\]
+
+A quick ratio of approximately 0.706 indicates that Verizon has less than one dollar in liquid assets for every dollar of current liabilities. 
+
+In general, a quick ratio below 1 suggests that a company may not have sufficient liquid assets to cover its short-term liabilities, which could indicate potential liquidity issues. 
+
+Therefore, based on the quick ratio calculated, Verizon does not have a reasonably healthy liquidity profile for FY 2022.",False,False,2282,0.0004540094999999999,4.970664688000397,0.0,False,wrong_refusal,1.0,recovered_correct
+"Does Verizon have a reasonably healthy liquidity profile based on its quick ratio for FY 2022? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",No. The quick ratio was approximately 0.54 for Verizon. It indicated that Verizon does not have a healthy liquidity profile.,R2_prompt_plus_more_chunks,Not stated in the provided context.,Not stated in the provided context.,True,False,3320,0.0004360005,0.8563108130001638,0.0,False,wrong_refusal,0.0,still_refused

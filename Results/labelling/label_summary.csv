@@ -1,0 +1,9 @@
+label,count,share,ci95_low,ci95_high,type
+refusal,27,0.458,0.337,0.583,
+wrong_number,6,0.102,0.047,0.205,intrinsic
+wrong_period,0,0.0,0.0,0.061,
+unit_scale,2,0.034,0.009,0.115,
+invented,0,0.0,0.0,0.061,extrinsic
+reasoning,16,0.271,0.174,0.396,
+judge_error,3,0.051,0.017,0.139,
+other,5,0.085,0.037,0.184,

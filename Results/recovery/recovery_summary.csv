@@ -1,0 +1,5 @@
+variant,A_refusal,n,recovered_correct,recovered_partial,still_refused,wrong_answer,kept_correct,broken,untraceable_number,avg_extra_tokens,cost_per_1000_retries_eur
+R1_prompt_only,correct_abstention,5,0,0,0,0,5,0,0,1651.0,0.218
+R1_prompt_only,wrong_refusal,27,9,3,15,0,0,0,0,1892.2,0.305
+R2_prompt_plus_more_chunks,correct_abstention,5,0,0,0,0,5,0,0,2665.8,0.351
+R2_prompt_plus_more_chunks,wrong_refusal,27,10,3,14,0,0,0,0,2713.0,0.403
