@@ -104,3 +104,18 @@ likely easier than natural ones. See `EXPERIMENT_DESIGN.md` for the full list.
 
 FinanceBench: https://huggingface.co/datasets/PatronusAI/financebench
 
+## Held-out test (T2-RAGBench FinQA)
+
+The refusal-recovery fix was tested on a second dataset after the method was frozen
+(git tag `frozen-before-heldout`, see FROZEN_SPEC.md).
+
+    python heldout_test.py --n 10  --outdir Results/heldout_trial   # trial
+    python heldout_test.py --n 300 --outdir Results/heldout         # full run
+
+300 random questions (seed 0) from the test split of the FinQA subset of T2-RAGBench
+(G4KMU/t2-ragbench). Choices made before the first real run, not stated in FROZEN_SPEC.md:
+the test split was used, and the judge sees the reference as the numeric answer plus the
+original FinQA answer. The full test was run three times; results are in Results/heldout*/
+and summarised in RUNS.md. Result: the retry recovered 2 to 3 of 19 to 20 refusals, much
+less than on FinanceBench; it also produced some wrong answers. See the thesis, Section 4.7.
+
