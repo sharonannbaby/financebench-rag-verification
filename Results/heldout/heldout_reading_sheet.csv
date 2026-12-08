@@ -1,0 +1,141 @@
+question,reference,response,judge_score,my_verdict
+"What is the average net state effective tax rate over the three-year period from 2015 to 2017 for CME Group, as reflected in the reconciliation of the statutory U.S. federal income tax rate to the effective tax rate?",2.9333333333333336 (original FinQA answer: 2.93),"To calculate the average net state effective tax rate over the three-year period from 2015 to 2017, we will use the values provided for state taxes net of federal benefit for each year.
+
+The values are as follows:
+- 2015: 3.0
+- 2016: 3.7
+- 2017: 2.1
+
+Now, we will calculate the average:
+
+\[
+\text{Average} = \frac{(3.0 + 3.7 + 2.1)}{3} = \frac{8.8}{3} \approx 2.93
+\]
+
+Thus, the average net state effective tax rate over the three-year period from 2015 to 2017 is approximately **2.93**.",1.0,
+"What is the average expected dividend per share for United Parcel Service in 2007, considering the provided expected dividend yield of 2.13%?",1.3674600000000001 (original FinQA answer: 1.4),"To calculate the average expected dividend per share for United Parcel Service in 2007, we need to use the expected dividend yield of 2.13%. 
+
+The expected dividend yield is calculated as:
+
+\[
+\text{Dividend Yield} = \frac{\text{Dividend per Share}}{\text{Price per Share}}
+\]
+
+Rearranging this formula to find the expected dividend per share gives us:
+
+\[
+\text{Dividend per Share} = \text{Dividend Yield} \times \text{Price per Share}
+\]
+
+However, the price per share is not directly provided in the context for 2007. We can use the average price at which employees purchased shares in 2007, which is $64.20.
+
+Now, substituting the values into the formula:
+
+\[
+\text{Dividend per Share} = 0.0213 \times 64.20
+\]
+
+Calculating this:
+
+\[
+\text{Dividend per Share} = 0.0213 \times 64.20 = 1.36626
+\]
+
+Thus, the average expected dividend per share for United Parcel Service in 2007 is approximately **$1.37**.",1.0,
+What is the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011?,1.780413568773234 (original FinQA answer: 1.8),"To calculate the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011, we need to use the values for current assets and current liabilities provided in the purchase price allocation.
+
+From the context:
+- Current Assets = $153,258,000 (in thousands)
+- Current Liabilities = $86,080,000 (in thousands)
+
+The current ratio is calculated using the formula:
+
+\[
+\text{Current Ratio} = \frac{\text{Current Assets}}{\text{Current Liabilities}}
+\]
+
+Substituting the values:
+
+\[
+\text{Current Ratio} = \frac{153258}{86080} \approx 1.78
+\]
+
+Thus, the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011 is approximately **1.78**.",1.0,
+What is the total effect of reclassifying certain separate accounts to the general account on net income and other comprehensive income for The Hartford in 2004?,324.0 (original FinQA answer: 324),"The total effect of reclassifying certain separate accounts to the general account on net income and other comprehensive income for The Hartford in 2004 can be found in the provided context.
+
+From the table, the values for reclassifying certain separate accounts to the general account are:
+- Net income: $30
+- Other comprehensive income: $294
+
+Thus, the total effect on net income and other comprehensive income is:
+- Net income: $30
+- Other comprehensive income: $294
+
+Therefore, the total effect is:
+- Net income: $30
+- Other comprehensive income: $294
+
+This indicates that the reclassification positively impacted both net income and other comprehensive income.",0.5,
+"What is the net change in the balance of employee separations liability during 2005 for American Tower Corporation, as reflected in the accrued restructuring liability table?",-364.0 (original FinQA answer: -364),"To determine the net change in the balance of employee separations liability during 2005 for American Tower Corporation, we need to look at the values provided in the context for employee separations.
+
+From the context, the relevant figures for employee separations are as follows:
+
+- Liability as of January 1, 2005: $823 (thousands)
+- 2005 expense: $-2397 (thousands)
+- 2005 cash payments: $665 (thousands)
+- Liability as of December 31, 2005: $84 (thousands)
+
+Now, we can calculate the net change in the balance of employee separations liability during 2005:
+
+1. Start with the liability as of January 1, 2005: $823
+2. Add the 2005 expense: $-2397
+3. Subtract the 2005 cash payments: $665
+
+Net change calculation:
+- Net change = (Liability as of January 1, 2005) + (2005 expense) - (2005 cash payments)
+- Net change = $823 + (-2397) - $665
+- Net change = $823 - $2397 - $665
+- Net change = $823 - $3062
+- Net change = $-2239 (thousands)
+
+Thus, the net change in the balance of employee separations liability during 2005 is a decrease of $2239 (thousands). 
+
+Answer: The net change in the balance of employee separations liability during 2005 is a decrease of $2239 (thousands).",0.0,
+"What was the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019?",9015431.44 (original FinQA answer: $ 9015431),"To determine the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019, we need to analyze the provided data.
+
+From the table, we see the following for the period:
+
+- Total number of shares purchased: 1,564,746
+- Total number of shares purchased as part of publicly announced plans or programs: 1,482,914
+
+To find the number of shares purchased not part of publicly announced plans or programs, we subtract the shares purchased as part of publicly announced plans from the total shares purchased:
+
+1,564,746 (total shares purchased) - 1,482,914 (shares purchased as part of publicly announced plans) = 81,832 shares
+
+Next, we need to calculate the total amount spent on these shares. The average price paid per share during this period is $110.17.
+
+Now, we calculate the total amount spent:
+
+81,832 shares * $110.17 per share = $9,016,074.44
+
+Thus, the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019, is approximately **$9,016,074.44**.",0.0,
+"What percentage of the total number of securities remaining available for future issuance under equity compensation plans does the number of securities remaining available for future issuance under equity compensation plans not approved by security holders represent, according to the CME Group's 2010 report?",0.0049115905485157185 (original FinQA answer: 0.491%),"To find the percentage of the total number of securities remaining available for future issuance under equity compensation plans that the number of securities remaining available for future issuance under equity compensation plans not approved by security holders represents, we need to use the values provided in the context.
+
+From the context, we have:
+
+- Total number of securities remaining available for future issuance under equity compensation plans (total): **5,156,223**
+- Number of securities remaining available for future issuance under equity compensation plans not approved by security holders: **5,978**
+
+Now, we can calculate the percentage:
+
+\[
+\text{Percentage} = \left( \frac{\text{Number of securities not approved}}{\text{Total number of securities}} \right) \times 100
+\]
+
+Substituting the values:
+
+\[
+\text{Percentage} = \left( \frac{5,978}{5,156,223} \right) \times 100 \approx 0.116\%
+\]
+
+Thus, the answer is approximately **0.116%**.",0.0,

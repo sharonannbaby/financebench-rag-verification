@@ -1,0 +1,211 @@
+question,reference,draft_A,response,refused,untraceable_number,extra_tokens,correctness
+"What was the working capital of Blockbuster at the time of its acquisition by DISH Network Corporation in 2011, as reflected in the purchase price allocation table?",67178.0 (original FinQA answer: 67178.0),Not stated in the provided context.,Not stated in the provided context.,True,False,1021,0.0
+"What is the net change in the balance of employee separations liability during 2005 for American Tower Corporation, as reflected in the accrued restructuring liability table?",-364.0 (original FinQA answer: -364),Not stated in the provided context.,"To determine the net change in the balance of employee separations liability during 2005 for American Tower Corporation, we need to look at the values provided in the context for employee separations.
+
+From the context, the relevant figures for employee separations are as follows:
+
+- Liability as of January 1, 2005: $823 (thousands)
+- 2005 expense: $-2397 (thousands)
+- 2005 cash payments: $665 (thousands)
+- Liability as of December 31, 2005: $84 (thousands)
+
+Now, we can calculate the net change in the balance of employee separations liability during 2005:
+
+1. Start with the liability as of January 1, 2005: $823
+2. Add the 2005 expense: $-2397
+3. Subtract the 2005 cash payments: $665
+
+Net change calculation:
+- Net change = (Liability as of January 1, 2005) + (2005 expense) - (2005 cash payments)
+- Net change = $823 + (-2397) - $665
+- Net change = $823 - $2397 - $665
+- Net change = $823 - $3062
+- Net change = $-2239 (thousands)
+
+Thus, the net change in the balance of employee separations liability during 2005 is a decrease of $2239 (thousands). 
+
+Answer: The net change in the balance of employee separations liability during 2005 is a decrease of $2239 (thousands).",False,False,1699,0.0
+What is the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011?,1.780413568773234 (original FinQA answer: 1.8),Not stated in the provided context.,"To calculate the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011, we need to use the values for current assets and current liabilities provided in the purchase price allocation.
+
+From the context:
+- Current Assets = $153,258,000 (in thousands)
+- Current Liabilities = $86,080,000 (in thousands)
+
+The current ratio is calculated using the formula:
+
+\[
+\text{Current Ratio} = \frac{\text{Current Assets}}{\text{Current Liabilities}}
+\]
+
+Substituting the values:
+
+\[
+\text{Current Ratio} = \frac{153258}{86080} \approx 1.78
+\]
+
+Thus, the current ratio of Blockbuster at the point of acquisition by DISH Network Corporation in 2011 is approximately **1.78**.",False,False,1177,1.0
+"What is the average expected dividend per share for United Parcel Service in 2007, considering the provided expected dividend yield of 2.13%?",1.3674600000000001 (original FinQA answer: 1.4),Not stated in the provided context.,"To calculate the average expected dividend per share for United Parcel Service in 2007, we need to use the expected dividend yield of 2.13%. 
+
+The expected dividend yield is calculated as:
+
+\[
+\text{Dividend Yield} = \frac{\text{Dividend per Share}}{\text{Price per Share}}
+\]
+
+Rearranging this formula to find the expected dividend per share gives us:
+
+\[
+\text{Dividend per Share} = \text{Dividend Yield} \times \text{Price per Share}
+\]
+
+However, the price per share is not directly provided in the context for 2007. We can use the average price at which employees purchased shares in 2007, which is $64.20.
+
+Now, substituting the values into the formula:
+
+\[
+\text{Dividend per Share} = 0.0213 \times 64.20
+\]
+
+Calculating this:
+
+\[
+\text{Dividend per Share} = 0.0213 \times 64.20 = 1.36626
+\]
+
+Thus, the average expected dividend per share for United Parcel Service in 2007 is approximately **$1.37**.",False,False,1352,1.0
+What is the total effect of reclassifying certain separate accounts to the general account on net income and other comprehensive income for The Hartford in 2004?,324.0 (original FinQA answer: 324),Not stated in the provided context.,"The total effect of reclassifying certain separate accounts to the general account on net income and other comprehensive income for The Hartford in 2004 can be found in the provided context.
+
+From the table, the values for reclassifying certain separate accounts to the general account are:
+- Net income: $30
+- Other comprehensive income: $294
+
+Thus, the total effect on net income and other comprehensive income is:
+- Net income: $30
+- Other comprehensive income: $294
+
+Therefore, the total effect is:
+- Net income: $30
+- Other comprehensive income: $294
+
+This indicates that the reclassification positively impacted both net income and other comprehensive income.",False,False,1643,0.5
+"What is the difference between the total sales and total payments received by Snap-on in 2013, as reflected in the company's consolidated financial statements for that year?",29.600000000000023 (original FinQA answer: 29.6),Not stated in the provided context.,Not stated in the provided context.,True,False,1108,0.0
+What is the percentage decrease in Entergy Louisiana's net income from 2003 to 2004 relative to the decrease in its net revenue over the same period?,0.44103773584905565 (original FinQA answer: 44.1%),"To calculate the percentage decrease in Entergy Louisiana's net income from 2003 to 2004 relative to the decrease in its net revenue over the same period, we first need the values for net income and net revenue.
+
+1. **Net Income:**
+   - 2003 net income: Not stated in the provided context.
+   - 2004 net income: Decreased by $18.7 million from 2003.
+
+   Since we do not have the exact value of the 2003 net income, we cannot calculate the percentage decrease in net income.
+
+2. **Net Revenue:**
+   - 2003 net revenue: $973.7 million
+   - 2004 net revenue: $931.3 million
+
+   The decrease in net revenue from 2003 to 2004 is:
+   \[
+   973.7 - 931.3 = 42.4 \text{ million}
+   \]
+
+   The percentage decrease in net revenue is calculated as:
+   \[
+   \left( \frac{42.4}{973.7} \right) \times 100 \approx 4.36\%
+   \]
+
+Since we do not have the exact value of the 2003 net income, we cannot provide the percentage decrease in net income. Therefore, the answer is:
+
+Not stated in the provided context.","To calculate the percentage decrease in Entergy Louisiana's net income from 2003 to 2004 relative to the decrease in its net revenue over the same period, we need to find the values for net income and net revenue for both years.
+
+1. **Net Income:**
+   - Net income in 2003 is not explicitly stated, but we know that it decreased by $18.7 million in 2004. Therefore, we can denote the net income in 2003 as \( X \) and in 2004 as \( X - 18.7 \).
+
+2. **Net Revenue:**
+   - Net revenue in 2003: $973.7 million
+   - Net revenue in 2004: $931.3 million
+   - Decrease in net revenue = $973.7 million - $931.3 million = $42.4 million
+
+3. **Calculating the percentage decrease in net income:**
+   - Since we do not have the exact value of net income for 2003, we cannot calculate the percentage decrease in net income directly. However, we can express it as:
+   \[
+   \text{Percentage decrease in net income} = \frac{18.7}{X} \times 100
+   \]
+
+4. **Calculating the percentage decrease in net revenue:**
+   \[
+   \text{Percentage decrease in net revenue} = \frac{42.4}{973.7} \times 100 \approx 4.36\%
+   \]
+
+5. **Relative decrease in net income to net revenue:**
+   - Since we cannot determine the exact percentage decrease in net income without knowing \( X \), we cannot provide a numerical answer for the relative decrease.
+
+Thus, the answer is:
+
+Not stated in the provided context.",True,False,1222,0.5
+"What was the net interest income for The Goldman Sachs Group, Inc. in billions, as reported in the consolidated statements of earnings for the year 2016?",2.5491 (original FinQA answer: 2.55),Not stated in the provided context.,Not stated in the provided context.,True,False,1291,0.0
+"What was the average value of 'other' loans held for sale by PNC Financial Services in the years 2012 and 2011, as reported in their 2013 Form 10-K?",100.5 (original FinQA answer: 100.5),Not stated in the provided context.,Not stated in the provided context.,True,False,1558,0.0
+"What was the ratio of statutory capital and surplus to statutory net income for the Bermuda subsidiaries of Chubb Limited in 2009, based on the provided statutory accounting data?",10.235380116959064 (original FinQA answer: 10 .),Not stated in the provided context.,Not stated in the provided context.,True,False,1298,0.0
+"What percentage of the total number of securities remaining available for future issuance under equity compensation plans does the number of securities remaining available for future issuance under equity compensation plans not approved by security holders represent, according to the CME Group's 2010 report?",0.0049115905485157185 (original FinQA answer: 0.491%),Not stated in the provided context.,"To find the percentage of the total number of securities remaining available for future issuance under equity compensation plans that the number of securities remaining available for future issuance under equity compensation plans not approved by security holders represents, we need to use the values provided in the context.
+
+From the context, we have:
+
+- Total number of securities remaining available for future issuance under equity compensation plans (total): **5,156,223**
+- Number of securities remaining available for future issuance under equity compensation plans not approved by security holders: **5,978**
+
+Now, we can calculate the percentage:
+
+\[
+\text{Percentage} = \left( \frac{\text{Number of securities not approved}}{\text{Total number of securities}} \right) \times 100
+\]
+
+Substituting the values:
+
+\[
+\text{Percentage} = \left( \frac{5,978}{5,156,223} \right) \times 100 \approx 0.116\%
+\]
+
+Thus, the answer is approximately **0.116%**.",False,False,1085,0.0
+,-0.06841982778682802 (original FinQA answer: -6.8%),Not stated in the provided context.,Not stated in the provided context.,True,False,1230,0.0
+"What was the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019?",9015431.44 (original FinQA answer: $ 9015431),Not stated in the provided context.,"To determine the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019, we need to analyze the provided data.
+
+From the table, we see the following for the period:
+
+- Total number of shares purchased: 1,564,746
+- Total number of shares purchased as part of publicly announced plans or programs: 1,482,914
+
+To find the number of shares purchased not part of publicly announced plans or programs, we subtract the shares purchased as part of publicly announced plans from the total shares purchased:
+
+1,564,746 (total shares purchased) - 1,482,914 (shares purchased as part of publicly announced plans) = 81,832 shares
+
+Next, we need to calculate the total amount spent on these shares. The average price paid per share during this period is $110.17.
+
+Now, we calculate the total amount spent:
+
+81,832 shares * $110.17 per share = $9,016,074.44
+
+Thus, the total amount spent by Analog Devices on share repurchases not part of publicly announced plans or programs during the three months ended November 2, 2019, is approximately **$9,016,074.44**.",False,False,1251,0.0
+"What is the average net state effective tax rate over the three-year period from 2015 to 2017 for CME Group, as reflected in the reconciliation of the statutory U.S. federal income tax rate to the effective tax rate?",2.9333333333333336 (original FinQA answer: 2.93),"To calculate the average net state effective tax rate over the three-year period from 2015 to 2017, we will use the effective tax expense (benefit) rate for each year:
+
+- 2015: Not stated in the provided context.
+- 2016: 32.9%
+- 2017: 36.3%
+
+Since the effective tax rate for 2015 is not stated, we cannot calculate the average for the three-year period.
+
+Answer: Not stated in the provided context.","To calculate the average net state effective tax rate over the three-year period from 2015 to 2017, we will use the values provided for state taxes net of federal benefit for each year.
+
+The values are as follows:
+- 2015: 3.0
+- 2016: 3.7
+- 2017: 2.1
+
+Now, we will calculate the average:
+
+\[
+\text{Average} = \frac{(3.0 + 3.7 + 2.1)}{3} = \frac{8.8}{3} \approx 2.93
+\]
+
+Thus, the average net state effective tax rate over the three-year period from 2015 to 2017 is approximately **2.93**.",False,False,1565,1.0
+"What was the unfavorable impact on operating expenses in 2012 due to a stronger US dollar, as reported by Fidelity National Information Services in their 2012 financial report?",91.8 (original FinQA answer: 91.8),Not stated in the provided context.,Not stated in the provided context.,True,False,647,0.0
+What percentage of International Paper's 2005 industrial packaging sales were attributed to containerboard sales?,0.1935135135135135 (original FinQA answer: 19%),Not stated in the provided context.,Not stated in the provided context.,True,False,1493,0.0
+What was the change in fair value of the financial market instruments used by Ace Tempest Life Re as part of its hedging strategy during 2010?,-26.0 (original FinQA answer: -26),Not stated in the provided context.,Not stated in the provided context.,True,False,1436,0.0
+"Approximately how many destinations does each continent have, given that Royal Caribbean Group's ships operate on a selection of worldwide itineraries that call on approximately 455 destinations on all seven continents?",65.0 (original FinQA answer: 65),Not stated in the provided context.,Not stated in the provided context.,True,False,1444,0.0
+"What was the average balance of unresolved home equity indemnification and repurchase claims for PNC Financial Services at December 31, 2012, and December 31, 2011, as reported in the 2013 Form 10-K?",92.0 (original FinQA answer: 92),Not stated in the provided context.,Not stated in the provided context.,True,False,951,0.0
