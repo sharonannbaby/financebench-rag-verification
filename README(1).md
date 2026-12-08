@@ -104,4 +104,4 @@ likely easier than natural ones. See `EXPERIMENT_DESIGN.md` for the full list.
 ## Data
 
 FinanceBench: https://huggingface.co/datasets/PatronusAI/financebench
-(not redistributed here).
+
