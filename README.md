@@ -1,6 +1,6 @@
 # Cheap verification layers for RAG over SEC filings (FinanceBench)
 
-Thesis code and results: does low-cost output verification reduce hallucination
+Thesis code and Results: does low-cost output verification reduce hallucination
 in a small retrieval-augmented generation (RAG) system for financial documents,
 and what actually causes the errors?
 
@@ -55,36 +55,36 @@ The scripts were run in Google Colab with checkpoints saved to Google Drive.
 
 ```bash
 # main run (scoped retrieval, recursive chunks)
-python rag_verification_experiment.py --n 150 --workers 4 --outdir results/scoped
+python rag_verification_experiment.py --n 150 --workers 4 --outdir Results/scoped
 
 # harder retrieval: search across all filings
-python rag_verification_experiment.py --n 150 --workers 4 --no-scope --outdir results/noscope
+python rag_verification_experiment.py --n 150 --workers 4 --no-scope --outdir Results/noscope
 
 # page-level chunking
-python rag_verification_experiment.py --n 150 --workers 4 --chunking page --outdir results/scoped_page
+python rag_verification_experiment.py --n 150 --workers 4 --chunking page --outdir Results/scoped_page
 
 # identical rerun, to measure run-to-run noise
-python rag_verification_experiment.py --n 150 --workers 4 --outdir results/scoped_rerun
+python rag_verification_experiment.py --n 150 --workers 4 --outdir Results/scoped_rerun
 
 # paired statistics
-python paired_analysis.py results/scoped/results_per_question.csv
-python compare_runs.py results/scoped/results_per_question.csv results/scoped_page/results_per_question.csv
+python paired_analysis.py Results/scoped/results_per_question.csv
+python compare_runs.py Results/scoped/results_per_question.csv Results/scoped_page/results_per_question.csv
 
 # manual labelling of imperfect answers
-python labelling_tools.py make   --results results/scoped/results_per_question.csv --outdir results/labelling
-python labelling_tools.py report --sheet results/labelling/labelling_sheet.csv --outdir results/labelling
+python labelling_tools.py make   --Results Results/scoped/results_per_question.csv --outdir Results/labelling
+python labelling_tools.py report --sheet Results/labelling/labelling_sheet.csv --outdir Results/labelling
 
 # planted-error test (needs the checkpoint written by the main run)
-python injection_test.py --ckpt <ckpt_..._A.pkl> --outdir results/injection
+python injection_test.py --ckpt <ckpt_..._A.pkl> --outdir Results/injection
 
 # refusal recovery
-python recovery_test.py --ckpt <ckpt_..._A.pkl> --results results/scoped/results_per_question.csv --outdir results/recovery
+python recovery_test.py --ckpt <ckpt_..._A.pkl> --Results Results/scoped/results_per_question.csv --outdir Results/recovery
 ```
 
 The `.pkl` checkpoints are not in the repository. Rerunning the main script
 recreates them. LLM calls are not perfectly repeatable even at temperature 0
 (the identical rerun differs slightly), so exact numbers can move by a small
-amount; the rerun in `results/scoped_rerun` shows the size of that noise.
+amount; the rerun in `Results/scoped_rerun` shows the size of that noise.
 
 ## Metrics
 
