@@ -47,7 +47,7 @@ difference is caused by the layer alone.
 
 ```bash
 pip install -r requirements.txt
-export OPENAI_API_KEY=...        # never commit the key
+export OPENAI_API_KEY=...       
 ```
 
 The scripts were run in Google Colab with checkpoints saved to Google Drive.
