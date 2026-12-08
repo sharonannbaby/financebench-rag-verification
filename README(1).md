@@ -38,7 +38,6 @@ difference is caused by the layer alone.
 | `labelling_tools.py` | Builds the sheet of imperfect answers for hand labelling, and summarises labels. |
 | `injection_test.py` | Plants known errors in correct answers to test what each layer can detect. |
 | `recovery_test.py` | Retries A's refusals with a revised prompt (variants R1, R2). |
-| `cost_analysis.py` | Converts tokens to euros and estimates break-even volume against GraphRAG. |
 | `EXPERIMENT_DESIGN.md` | Design, GraphRAG fairness criteria, limitations. |
 | `FROZEN_SPEC.md` | Method fixed before the held-out test (git tag `frozen-before-heldout`). |
 | `results/` | Outputs of every run (see below). |
